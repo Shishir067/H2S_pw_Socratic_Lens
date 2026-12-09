@@ -1,6 +1,6 @@
-# SocraticLens
+# Socratic Learning
 
-SocraticLens is a Socratic learning interface built for **PromptWars 2026, Challenge 3: Human-AI Interaction**. Instead of returning a wall of text, it introduces a concept in a few sentences and asks one guiding question. A live companion panel keeps verified Google Search sources, definitions, and a rolling summary close at hand.
+Socratic Learning is a Socratic learning interface built for **PromptWars 2026, Challenge 3: Human-AI Interaction**. Instead of returning a wall of text, it introduces a concept in a few sentences and asks one guiding question. A live companion panel keeps verified Google Search sources, definitions, and a rolling summary close at hand.
 
 ## Run locally
 

@@ -113,9 +113,9 @@ export default function Home() {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <Link className="brand" href="/" aria-label="SocraticLens home">
+        <Link className="brand" href="/" aria-label="Socratic Learning home">
           <span className="brand-mark" aria-hidden="true">S</span>
-          <span>Socratic<span className="brand-light">Lens</span></span>
+          <span>Socratic <span className="brand-light">Learning</span></span>
         </Link>
         <div className="topbar-actions">
           <span className="challenge-badge"><span aria-hidden="true">✦</span> CHALLENGE 03</span>
@@ -185,10 +185,10 @@ export default function Home() {
 
           {error && <p className="error-message" role="alert">{error}</p>}
           <form className="composer" onSubmit={handleSubmit}>
-            <label className="sr-only" htmlFor="question-input">Ask SocraticLens a question or share an answer</label>
+            <label className="sr-only" htmlFor="question-input">Ask Socratic Learning a question or share an answer</label>
             <textarea
               id="question-input"
-              aria-label="Ask SocraticLens a question or share an answer"
+              aria-label="Ask Socratic Learning a question or share an answer"
               maxLength={1000}
               placeholder="Ask a question or share what you think…"
               value={prompt}
@@ -216,7 +216,7 @@ export default function Home() {
           summary={summary}
         />
       </main>
-      <footer className="page-footer"><span>SocraticLens</span><span>Learn by thinking, not scrolling.</span></footer>
+      <footer className="page-footer"><span>Socratic Learning</span><span>Learn by thinking, not scrolling.</span></footer>
     </div>
   );
 }
